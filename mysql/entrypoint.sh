@@ -9,4 +9,6 @@ else
 fi    
 
 # making it avaibale as env
-export MYSQL_ROOT_PASSWORD=$PASSWORD
+export MYSQL_ROOT_PASSWORD=$PASSWORD 
+rm -rf /tmp/mysql_secret_password.txt
+exec /entypoint.sh mysqld
